@@ -124,11 +124,14 @@ fun App() {
                     onClick = {
                         count--
                     },
+                    enabled = count>0,
                     shape = CircleShape,
                     modifier = Modifier.size(90.dp),
                     colors = ButtonDefaults.buttonColors(
                         containerColor = cream,
                         contentColor = green,
+                        disabledContainerColor = cardGreen,
+                        disabledContentColor = Color.Gray,
                     )
                 ){
                     Text(text = "-", fontSize = 45.sp, lineHeight = 54.sp, fontWeight = FontWeight.Bold)
@@ -152,9 +155,11 @@ fun App() {
                 onClick = {
                     count = 0
                 },
+                enabled = count>0,
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.Transparent,
                     contentColor = gold,
+                    disabledContainerColor = Color.Gray,
                 ),
                 modifier = Modifier.fillMaxWidth().padding(50.dp)
             ){
